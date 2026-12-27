@@ -1,0 +1,518 @@
+
+/* =========================================
+   AMAJOL - ESTILOS DE NOSOTROS Y CONTACTO
+   ========================================= */
+
+.pagina-amajol {
+    margin: 0;
+    min-height: 100vh;
+    background: #f7f8fb;
+    color: #192d50;
+    overflow-x: hidden;
+}
+
+/* MENÚ */
+
+.menu-paginas {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.menu-paginas a {
+    position: relative;
+    color: #192d50;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 700;
+    transition: color .3s ease;
+}
+
+.menu-paginas a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -7px;
+    width: 0;
+    height: 2px;
+    background: #bd9850;
+    transition: width .3s ease;
+}
+
+.menu-paginas a:hover,
+.menu-paginas a.activo {
+    color: #bd9850;
+}
+
+.menu-paginas a:hover::after,
+.menu-paginas a.activo::after {
+    width: 100%;
+}
+
+/* CONTENEDOR */
+
+.pagina-informativa {
+    width: 94%;
+    max-width: 1450px;
+    margin: 25px auto 70px;
+}
+
+/* PORTADA */
+
+.hero-informativo {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+    min-height: 340px;
+    padding: 55px 7%;
+    overflow: hidden;
+    border: 1px solid rgba(189, 152, 80, .5);
+    border-radius: 18px;
+    color: #fff;
+    background:
+        radial-gradient(circle at 80% 25%, rgba(189,152,80,.22), transparent 35%),
+        linear-gradient(120deg, #101d3b, #243d66);
+    box-shadow: 0 15px 35px rgba(16,29,59,.15);
+}
+
+.hero-info-text {
+    position: relative;
+    z-index: 2;
+    max-width: 650px;
+}
+
+.hero-info-text h1 {
+    margin: 15px 0;
+    font-family: Georgia, serif;
+    font-size: clamp(32px, 5vw, 54px);
+    line-height: 1.15;
+}
+
+.hero-info-text h1 span {
+    color: #e7c36f;
+}
+
+.hero-info-text p {
+    max-width: 580px;
+    color: #e0e3eb;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.hero-informativo .eyebrow {
+    color: #e7c36f;
+    letter-spacing: 2px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.hero-info-decoration {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    min-width: 190px;
+    min-height: 190px;
+    border: 1px solid rgba(234,215,165,.5);
+    border-radius: 50%;
+    background: rgba(255,255,255,.06);
+    color: #e7c36f;
+    font-size: 43px;
+    animation: decoracionFlotante 4s ease-in-out infinite;
+}
+
+.hero-info-decoration span:nth-child(2) {
+    font-size: 25px;
+}
+
+@keyframes decoracionFlotante {
+    0%, 100% {
+        transform: translateY(0) rotate(-3deg);
+    }
+    50% {
+        transform: translateY(-12px) rotate(3deg);
+    }
+}
+
+/* BOTONES */
+
+.boton-navidad {
+    display: inline-block;
+    margin-top: 17px;
+    padding: 13px 23px;
+    border: 1px solid #e7c36f;
+    border-radius: 30px;
+    background: linear-gradient(135deg, #e7c36f, #bd9850);
+    color: #101d3b;
+    font-weight: bold;
+    text-decoration: none;
+    transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.boton-navidad:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 22px rgba(189,152,80,.3);
+}
+
+/* SECCIONES */
+
+.seccion-nosotros,
+.seccion-contacto {
+    margin-top: 65px;
+}
+
+.seccion-nosotros .section-heading,
+.seccion-contacto .section-heading {
+    margin-bottom: 28px;
+}
+
+.seccion-nosotros .section-heading h2,
+.seccion-contacto .section-heading h2 {
+    color: #192d50;
+    font-family: Georgia, serif;
+    font-size: 32px;
+}
+
+.seccion-nosotros .section-heading p,
+.seccion-contacto .section-heading p {
+    color: #687386;
+    line-height: 1.7;
+}
+
+/* TARJETAS NOSOTROS */
+
+.nosotros-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.nosotros-card {
+    position: relative;
+    overflow: hidden;
+    padding: 32px 27px;
+    border: 1px solid #e6e8ed;
+    border-bottom: 4px solid #bd9850;
+    border-radius: 15px;
+    background: #fff;
+    box-shadow: 0 8px 25px rgba(16,29,59,.07);
+    transition: transform .35s ease, box-shadow .35s ease;
+}
+
+.nosotros-card::before,
+.contacto-card::before {
+    content: "✦";
+    position: absolute;
+    top: 14px;
+    right: 18px;
+    color: #bd9850;
+    opacity: .7;
+    font-size: 22px;
+}
+
+.nosotros-card:hover,
+.contacto-card:hover {
+    transform: translateY(-9px);
+    box-shadow: 0 16px 32px rgba(16,29,59,.13);
+}
+
+.info-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 65px;
+    height: 65px;
+    margin-bottom: 20px;
+    border: 1px solid rgba(189,152,80,.5);
+    border-radius: 50%;
+    background: #f8f2e5;
+    color: #bd9850;
+    font-size: 35px;
+}
+
+.nosotros-card h2,
+.contacto-card h2 {
+    margin-bottom: 13px;
+    color: #192d50;
+    font-family: Georgia, serif;
+    font-size: 22px;
+}
+
+.nosotros-card p,
+.contacto-card p {
+    color: #667085;
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+/* TARJETAS CONTACTO */
+
+.contacto-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.contacto-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 35px 25px;
+    border: 1px solid #e6e8ed;
+    border-radius: 15px;
+    background: #fff;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(16,29,59,.07);
+    transition: transform .35s ease, box-shadow .35s ease;
+}
+
+.contacto-icono {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 78px;
+    height: 78px;
+    margin-bottom: 18px;
+    border: 1px solid rgba(189,152,80,.5);
+    border-radius: 50%;
+    background: #f8f2e5;
+    color: #bd9850;
+    font-size: 39px;
+}
+
+.contacto-card p {
+    flex: 1;
+    margin-bottom: 10px;
+}
+
+/* FRANJA NAVIDEÑA */
+
+.franja-navidad {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    margin-top: 70px;
+    padding: 45px 7%;
+    overflow: hidden;
+    border-radius: 16px;
+    background:
+        radial-gradient(circle at 80% 50%, rgba(189,152,80,.2), transparent 35%),
+        linear-gradient(120deg, #101d3b, #243d66);
+    color: #fff;
+}
+
+.franja-navidad .eyebrow {
+    color: #e7c36f;
+    font-size: 12px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+.franja-navidad h2 {
+    margin: 12px 0;
+    font-family: Georgia, serif;
+    font-size: 29px;
+}
+
+.franja-navidad p {
+    color: #e0e3eb;
+    line-height: 1.7;
+}
+
+.franja-regalos {
+    font-size: 55px;
+    white-space: nowrap;
+    animation: regalosFlotantes 3s ease-in-out infinite;
+}
+
+@keyframes regalosFlotantes {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+/* PIE DE PAGINA */
+
+.pagina-amajol .footer {
+    position: relative;
+    margin-top: 0;
+    text-align: center;
+}
+
+.pagina-amajol .footer small {
+    display: block;
+    margin-top: 25px;
+    color: #e0e3eb;
+}
+
+/* NIEVE */
+
+.pagina-amajol .snow-container {
+    position: fixed;
+    inset: 0;
+    z-index: 50;
+    overflow: hidden;
+    pointer-events: none;
+}
+
+.pagina-amajol .snowflake {
+    position: absolute;
+    top: -30px;
+    color: #b8d9f5;
+    text-shadow: 0 0 8px rgba(255,255,255,.8);
+    user-select: none;
+    animation: caerNieve linear forwards;
+}
+
+@keyframes caerNieve {
+    to {
+        transform: translate3d(35px, 110vh, 0) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* DECORACION LATERAL */
+
+.pagina-amajol .christmas-side-decoration {
+    position: fixed;
+    z-index: 5;
+    right: 12px;
+    bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    pointer-events: none;
+    font-size: 23px;
+    animation: brilloNavidad 3s ease-in-out infinite;
+}
+
+@keyframes brilloNavidad {
+    0%, 100% {
+        opacity: .65;
+    }
+    50% {
+        opacity: 1;
+        transform: translateY(-5px);
+    }
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+    .nosotros-grid,
+    .contacto-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .hero-info-decoration {
+        min-width: 145px;
+        min-height: 145px;
+        font-size: 35px;
+    }
+}
+
+@media (max-width: 650px) {
+    .pagina-informativa {
+        width: 92%;
+        margin-top: 15px;
+    }
+
+    .menu-paginas {
+        justify-content: center;
+        gap: 15px;
+        width: 100%;
+        padding: 12px 5px;
+    }
+
+    .menu-paginas a {
+        font-size: 13px;
+    }
+
+    .hero-informativo {
+        flex-direction: column;
+        align-items: flex-start;
+        min-height: 0;
+        padding: 35px 25px;
+    }
+
+    .hero-info-decoration {
+        align-self: center;
+        min-width: 120px;
+        min-height: 120px;
+        font-size: 30px;
+    }
+
+    .nosotros-grid,
+    .contacto-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .seccion-nosotros .section-heading h2,
+    .seccion-contacto .section-heading h2 {
+        font-size: 26px;
+    }
+
+    .franja-navidad {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 32px 25px;
+    }
+
+    .franja-navidad h2 {
+        font-size: 24px;
+    }
+
+    .franja-regalos {
+        align-self: center;
+        font-size: 42px;
+    }
+
+    .pagina-amajol .christmas-side-decoration {
+        display: none;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .pagina-amajol *,
+    .pagina-amajol *::before,
+    .pagina-amajol *::after {
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+    }
+}
+
+
+.nosotros-card,
+.contacto-card {
+    opacity: 0;
+    transform: translateY(25px);
+    transition:
+        opacity .6s ease,
+        transform .6s ease,
+        box-shadow .35s ease;
+}
+
+.nosotros-card.visible,
+.contacto-card.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.nosotros-card.visible:hover,
+.contacto-card.visible:hover {
+    transform: translateY(-9px);
+}

@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="AMAJOL: moda, accesorios y belleza.">
+
+    <title>AMAJOL | Moda y elegancia</title>
+
+    <link rel="stylesheet" href="/Amajol/CSS/style.css">
+</head>
+
+<body>
+
+    
+    <div class="top-message">
+        ✨ La magia de la Navidad también se viste de elegancia ✨
+    </div>
+
+
+    
+
+<header class="header">
+
+  
+  <div class="header-main">
+
+    
+    <a href="index.html" class="logo">
+      <img
+        src="imagenes/logo amajol.jpg"
+        alt="Logo oficial de AMAJOL"
+      >
+      AMAJOL
+    </a>
+
+    
+    <div class="search-box">
+      <input
+        type="search"
+        id="q"
+        placeholder="Busca tu prenda favorita..."
+      >
+
+      <button id="searchBtn" type="button">
+        Buscar
+      </button>
+    </div>
+
+    
+    <button class="cart-button" id="open" type="button">
+      Mi carrito
+      <span id="n">0</span>
+    </button>
+
+  </div>
+
+  
+  <nav class="navigation" id="nav"></nav>
+
+</header>
+
+
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="container">
+
+
+        <!-- PORTADA / BANNER -->
+        <section class="hero">
+
+            <div class="hero-text">
+
+                <span class="hero-label">
+                    COLECCIÓN ESPECIAL
+                </span>
+
+                <h1 id="ht">
+                    Estilo con carácter
+                </h1>
+
+                <p id="hp">
+                    Descubre prendas que reflejan tu personalidad.
+                </p>
+
+                <button id="hb" type="button">
+                    Ver prendas
+                </button>
+
+            </div>
+
+            <div class="hero-art" id="hi">
+                <span>🎁</span>
+            </div>
+
+            <div class="hero-decoration">
+                ✦
+            </div>
+
+        </section>
+
+
+        <!-- INDICADORES DEL BANNER -->
+        <div class="dots" id="dots"></div>
+
+
+        <!-- BENEFICIOS -->
+        <section class="benefits">
+
+            <article class="benefit">
+
+                <span class="benefit-icon">🚚</span>
+
+                <div>
+                    <h3>Envíos a domicilio</h3>
+                    <p>Recibe tu pedido en casa.</p>
+                </div>
+
+            </article>
+
+
+            <article class="benefit">
+
+                <span class="benefit-icon">🛍️</span>
+
+                <div>
+                    <h3>Recogida en tienda</h3>
+                    <p>Compra en línea y pasa a buscarlo.</p>
+                </div>
+
+            </article>
+
+
+            <article class="benefit">
+
+                <span class="benefit-icon">🎄</span>
+
+                <div>
+                    <h3>Edición navideña</h3>
+                    <p>Encuentra detalles para esta temporada.</p>
+                </div>
+
+            </article>
+
+        </section>
+
+
+        <!-- CATEGORÍAS -->
+        <section class="section">
+
+            <div class="section-heading">
+
+                <div>
+                    <span class="eyebrow">
+                        ENCUENTRA TU ESTILO
+                    </span>
+
+                    <h2>Compra por sección</h2>
+                </div>
+
+            </div>
+
+            <div class="categories" id="tiles"></div>
+
+        </section>
+
+
+        <!-- COLECCIÓN DE PRODUCTOS -->
+        <section id="collection" class="seccion">
+
+            <div class="section-heading collection-heading">
+
+                <div>
+
+                    <span class="eyebrow">
+                        DESCUBRE NUESTRA SELECCIÓN
+                    </span>
+
+                    <h2 id="title">
+                        Toda la colección
+                    </h2>
+
+                    <p id="resultCount">
+                        Nuestros productos
+                    </p>
+
+                </div>
+
+                <!-- ORDENAR PRODUCTOS -->
+                <select id="sort" aria-label="Ordenar productos">
+
+                    <option value="">
+                        Destacados
+                    </option>
+
+                    <option value="1">
+                        Menor precio
+                    </option>
+
+                    <option value="-1">
+                        Mayor precio
+                    </option>
+
+                </select>
+
+            </div>
+
+            <!-- PRODUCTOS GENERADOS CON JAVASCRIPT -->
+            <div class="products" id="grid"></div>
+
+        </section>
+
+
+        <!-- CARRUSEL DE ACCESORIOS Y BELLEZA -->
+        <section class="section beauty-section" id="beauty">
+
+            <div class="section-heading">
+
+                <div>
+
+                    <span class="eyebrow">
+                        EL TOQUE FINAL
+                    </span>
+
+                    <h2>Accesorios y belleza</h2>
+
+                    <p>
+                        Pequeños detalles que hacen la diferencia.
+                    </p>
+
+                </div>
+
+                <!-- CONTROLES DEL CARRUSEL -->
+                <div class="carousel-controls">
+
+                    <button
+                        id="beautyPrev"
+                        type="button"
+                        aria-label="Anterior"
+                    >
+                        ‹
+                    </button>
+
+                    <button
+                        id="beautyNext"
+                        type="button"
+                        aria-label="Siguiente"
+                    >
+                        ›
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- PRODUCTOS DEL CARRUSEL -->
+            <div class="carousel-window">
+
+                <div
+                    class="carousel-track"
+                    id="beautyTrack"
+                ></div>
+
+            </div>
+
+
+            <button
+                class="outline-button"
+                id="beautyMore"
+                type="button"
+            >
+                Ver todos los accesorios y productos de belleza
+            </button>
+
+        </section>
+
+
+        <!-- PROMOCIÓN NAVIDEÑA -->
+        <section class="christmas-promo">
+
+            <div class="promo-content">
+
+                <span>
+                    UNA NAVIDAD CON ESTILO
+                </span>
+
+                <h2>
+                    Regala elegancia. Comparte alegría.
+                </h2>
+
+                <p>
+                    Encuentra ese detalle especial para esta temporada.
+                </p>
+
+                <button id="offersBtn" type="button">
+                    Descubrir ofertas
+                </button>
+
+            </div>
+
+            <div class="promo-gifts">
+                🎁 🎄 🎁
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="footer">
+
+        <div class="footer-decoration">
+            ✦ ❄ ✧ ❄ ✦
+        </div>
+
+        <h2>AMAJOL</h2>
+
+        <p>Vístete con elegancia.</p>
+
+
+        <!-- REDES SOCIALES -->
+        <div class="footer-social">
+
+            <h3>Síguenos en nuestras redes</h3>
+
+            <p>
+                Descubre novedades, ofertas y nuevas colecciones.
+            </p>
+
+            <div class="social-links">
+
+                <a
+                    href="https://www.instagram.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Instagram"
+                >
+                    <span>◎</span>
+                    Instagram
+                </a>
+
+
+                <a
+                    href="https://www.facebook.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Facebook"
+                >
+                    <span>f</span>
+                    Facebook
+                </a>
+
+
+                <a
+                    href="https://www.tiktok.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="TikTok"
+                >
+                    <span>♪</span>
+                    TikTok
+                </a>
+
+
+                <a
+                    href="https://wa.me/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="WhatsApp"
+                >
+                    <span>☏</span>
+                    WhatsApp
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <small>
+            © 2026 AMAJOL. Todos los derechos reservados.
+        </small>
+
+    </footer>
+
+
+    <!-- NOTIFICACIONES -->
+    <div class="toast" id="toast"></div>
+
+
+    <!-- NIEVE NAVIDEÑA -->
+    <div
+        class="snow-container"
+        id="snowContainer"
+        aria-hidden="true"
+    ></div>
+
+
+    <!-- DECORACIÓN NAVIDEÑA LATERAL -->
+    <div
+        class="christmas-side-decoration"
+        aria-hidden="true"
+    >
+
+        <span>🎄</span>
+        <span>🎁</span>
+        <span>⭐</span>
+
+    </div>
+
+
+    <!-- FONDO DEL CARRITO -->
+    <div class="overlay" id="overlay"></div>
+
+
+    <!-- PANEL DEL CARRITO -->
+    <aside class="cart-panel" id="cartPanel">
+
+        <div class="cart-header">
+
+            <h2>Mi carrito</h2>
+
+            <button
+                id="close"
+                type="button"
+                aria-label="Cerrar carrito"
+            >
+                ×
+            </button>
+
+        </div>
+
+
+        <!-- PRODUCTOS AGREGADOS -->
+        <div class="cart-items" id="list"></div>
+
+
+        <!-- TOTAL -->
+        <div class="cart-total">
+
+            <span>Total</span>
+
+            <strong id="total">
+                RD$0
+            </strong>
+
+        </div>
+
+
+        <!-- FORMULARIO DEL PEDIDO -->
+        <form id="pedido">
+
+            <h3>Datos del pedido</h3>
+
+
+            <label for="nombre">
+                Nombre completo
+            </label>
+
+            <input
+                type="text"
+                id="nombre"
+                name="nombre"
+                required
+                placeholder="Tu nombre"
+            >
+
+
+            <label for="tel">
+                Teléfono
+            </label>
+
+            <input
+                type="tel"
+                id="tel"
+                name="tel"
+                required
+                placeholder="Tu número"
+            >
+
+
+            <label for="entrega">
+                Tipo de entrega
+            </label>
+
+            <select
+                id="entrega"
+                name="entrega"
+                required
+            >
+
+                <option value="">
+                    Selecciona una opción
+                </option>
+
+                <option value="Delivery">
+                    Delivery
+                </option>
+
+                <option value="Recogida en tienda">
+                    Recogida en tienda
+                </option>
+
+            </select>
+
+
+            <label for="dir">
+                Dirección
+            </label>
+
+            <textarea
+                id="dir"
+                name="dir"
+                rows="3"
+                placeholder="Dirección de entrega"
+            ></textarea>
+
+
+            <button
+                class="checkout-button"
+                type="submit"
+            >
+                Realizar pedido por WhatsApp
+            </button>
+
+        </form>
+
+    </aside>
+
+
+    <!-- ARCHIVOS JAVASCRIPT -->
+    <script src="productos.js"></script>
+    <script src="app.js"></script>
+
+</body>
+
+</html>
