@@ -6,7 +6,7 @@ const DB = [
     category: "Mujer",
     price: 1850,
     oldPrice: 2200,
-    image: "imagenes/vestido elegante.jpg",
+    image: "vestido elegante.jpg",
     sizes: ["Talla S", "Talla M", "Talla L"]
   },
   {
@@ -14,7 +14,7 @@ const DB = [
     category: "Mujer",
     price: 950,
     oldPrice: 1200,
-    image: "imagenes/casual blusa.jpg",
+    image: "casual blusa.jpg",
     sizes: ["Talla S", "Talla M", "Talla L"]
   },
   {
@@ -22,7 +22,7 @@ const DB = [
     category: "Mujer",
     price: 1450,
     oldPrice: 1700,
-    image: "imagenes/vestido verano.jpg",
+    image: "vestido verano.jpg",
     sizes: ["Talla S", "Talla M", "Talla L"]
   },
   {
@@ -30,7 +30,7 @@ const DB = [
     category: "Mujer",
     price: 1250,
     oldPrice: 1500,
-    image: "imagenes/pantalon femenino.jpg",
+    image: "pantalon femenino.jpg",
     sizes: ["Talla S", "Talla M", "Talla L"]
   },
 
@@ -40,7 +40,7 @@ const DB = [
     category: "Hombre",
     price: 1350,
     oldPrice: 1600,
-    image: "imagenes/camisa formal.jpg",
+    image: "camisa formal.jpg",
     sizes: ["Talla S", "Talla M", "Talla L", "Talla XL"]
   },
   {
@@ -48,7 +48,7 @@ const DB = [
     category: "Hombre",
     price: 1650,
     oldPrice: 1900,
-    image: "imagenes/pantalon clasico.jpg",
+    image: "pantalon clasico.jpg",
     sizes: ["Talla S", "Talla M", "Talla L", "Talla XL"]
   },
   {
@@ -56,7 +56,7 @@ const DB = [
     category: "Hombre",
     price: 2500,
     oldPrice: 2900,
-    image: "imagenes/chaqueta moderna.jpg",
+    image: "chaqueta moderna.jpg",
     sizes: ["Talla S", "Talla M", "Talla L", "Talla XL"]
   },
   {
@@ -64,7 +64,7 @@ const DB = [
     category: "Hombre",
     price: 1100,
     oldPrice: 1350,
-    image: "imagenes/camisa casual.jpg",
+    image: "camisa casual.jpg",
     sizes: ["Talla S", "Talla M", "Talla L", "Talla XL"]
   },
 
@@ -74,7 +74,7 @@ const DB = [
     category: "Niños",
     price: 650,
     oldPrice: 800,
-    image: "imagenes/camisa infantil.jpg",
+    image: "camisa infantil.jpg",
     sizes: ["Talla 4", "Talla 6", "Talla 8", "Talla 10"]
   },
   {
@@ -82,7 +82,7 @@ const DB = [
     category: "Niños",
     price: 850,
     oldPrice: 1000,
-    image: "imagenes/pantalon infantil.jpg",
+    image: "pantalon infantil.jpg",
     sizes: ["Talla 4", "Talla 6", "Talla 8", "Talla 10"]
   },
   {
@@ -90,7 +90,7 @@ const DB = [
     category: "Niños",
     price: 950,
     oldPrice: 1150,
-    image: "imagenes/vestido infantil.jpg",
+    image: "vestido infantil.jpg",
     sizes: ["Talla 4", "Talla 6", "Talla 8"]
   },
   {
@@ -98,7 +98,7 @@ const DB = [
     category: "Niños",
     price: 1250,
     oldPrice: 1500,
-    image: "imagenes/chaqueta infantil.jpg",
+    image: "chaqueta infantil.jpg",
     sizes: ["Talla 4", "Talla 6", "Talla 8", "Talla 10"]
   },
 
@@ -108,7 +108,7 @@ const DB = [
     category: "Accesorios",
     price: 1800,
     oldPrice: 2100,
-    image: "imagenes/bolso elegante.jpg",
+    image: "bolso elegante.jpg",
     sizes: ["Talla única"]
   },
   {
@@ -116,7 +116,7 @@ const DB = [
     category: "Accesorios",
     price: 1200,
     oldPrice: 1450,
-    image: "imagenes/cartera casual.jpg",
+    image: "cartera casual.jpg",
     sizes: ["Talla única"]
   },
   {
@@ -124,7 +124,7 @@ const DB = [
     category: "Accesorios",
     price: 1550,
     oldPrice: 1800,
-    image: "imagenes/bolso de fiesta.jpg",
+    image: "bolso de fiesta.jpg",
     sizes: ["Talla única"]
   },
   {
@@ -132,7 +132,7 @@ const DB = [
     category: "Accesorios",
     price: 1400,
     oldPrice: 1650,
-    image: "imagenes/cartera femenina.jpg",
+    image: "cartera femenina.jpg",
     sizes: ["Talla única"]
   },
   {
@@ -140,7 +140,7 @@ const DB = [
     category: "Accesorios",
     price: 750,
     oldPrice: 950,
-    image: "imagenes/collar dorado.jpg",
+    image: "collar dorado.jpg",
     sizes: ["Talla única"]
   },
   {
@@ -148,7 +148,7 @@ const DB = [
     category: "Accesorios",
     price: 550,
     oldPrice: 700,
-    image: "imagenes/aretes elegantes.jpg",
+    image: "aretes elegantes.jpg",
     sizes: ["Talla única"]
   },
 
@@ -158,7 +158,7 @@ const DB = [
     category: "Maquillaje",
     price: 450,
     oldPrice: 550,
-    image: "imagenes/labial rojo.jpg",
+    image: "labial rojo.jpg",
     sizes: ["Talla única"]
   },
   {
@@ -166,7 +166,7 @@ const DB = [
     category: "Maquillaje",
     price: 850,
     oldPrice: 1000,
-    image: "imagenes/paleta sombras.jpg",
+    image: "paleta sombras.jpg",
     sizes: ["Talla única"]
   },
   {
@@ -174,7 +174,7 @@ const DB = [
     category: "Maquillaje",
     price: 950,
     oldPrice: 1150,
-    image: "imagenes/set brochas.jpg",
+    image: "set brochas.jpg",
     sizes: ["Talla única"]
   },
   {
@@ -182,7 +182,7 @@ const DB = [
     category: "Maquillaje",
     price: 750,
     oldPrice: 900,
-    image: "imagenes/base maquillaje.jpg",
+    image: "base maquillaje.jpg",
     sizes: ["Talla única"]
   },
   {
@@ -190,7 +190,7 @@ const DB = [
     category: "Maquillaje",
     price: 550,
     oldPrice: 700,
-    image: "imagenes/rubor compacto.jpg",
+    image: "rubor compacto.jpg",
     sizes: ["Talla única"]
   },
   {
@@ -198,7 +198,7 @@ const DB = [
     category: "Maquillaje",
     price: 350,
     oldPrice: 450,
-    image: "imagenes/delineador ojos.jpg",
+    image: "delineador ojos.jpg",
     sizes: ["Talla única"]
   },
   {
@@ -206,7 +206,7 @@ const DB = [
     category: "Maquillaje",
     price: 1850,
     oldPrice: 2200,
-    image: "imagenes/perfume elegante.jpg",
+    image: "/perfume elegante.jpg",
     sizes: ["Talla única"]
   }
 ];
